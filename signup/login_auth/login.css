@@ -1,0 +1,79 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+body {
+  min-height: 100vh;
+  /* background: #f4f6f9; */
+  font-family: 'Inter', sans-serif;
+  background-image: url("https://i.pinimg.com/736x/d6/03/5c/d6035c0a9b11f925c12a02668a307a33.jpg");
+}
+
+/* ===== Heading ===== */
+h1.container {
+  margin-top: 40px;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color:white;
+}
+
+/* ===== Form Card ===== */
+form.container {
+  max-width: 420px;
+  background: rgba(222, 227, 235, 0.192);
+  padding: 25px 28px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Labels ===== */
+.form-label {
+  font-weight: 500;
+  color: white
+}
+
+/* ===== Inputs ===== */
+.form-control {
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-control:focus {
+  border-color: rgba(13,110,253,.25);
+  box-shadow: 0 0 0 0.15rem rgba(13,110,253,.25);
+}
+
+/* ===== Button ===== */
+#btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* ===== Message ===== */
+#msg {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* ===== Bottom Link ===== */
+div.container:last-of-type {
+  max-width: 420px;
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+div.container a {
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+}
+.container{
+    color: white;
+}
